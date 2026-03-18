@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "name": "University of Oxford",
+    "country": "United Kingdom",
+    "shortDescription": "Experience world-class education in an iconic, historic city.",
+    "description": "The University of Oxford is a collegiate research university in Oxford, England. Discover a blend of rich heritage and cutting-edge research. Explore beautiful architecture, punting on the Thames, and a uniquely vibrant academic atmosphere.",
+    "imageUrl": "https://images.unsplash.com/photo-1541512416146-368ab1f4b295?q=80&w=600&auto=format&fit=crop",
+    "duration": "1 Semester",
+    "language": "English"
+  },
+  {
+    "id": "2",
+    "name": "University of Tokyo",
+    "country": "Japan",
+    "shortDescription": "Study in the heart of Japan's bustling capital.",
+    "description": "The University of Tokyo is Japan's premier university. Dive into Japanese culture, state-of-the-art technology, and urban exploration. The campus features stunning seasonal changes, especially during cherry blossom season.",
+    "imageUrl": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=600&auto=format&fit=crop",
+    "duration": "1 Year",
+    "language": "Japanese / English"
+  },
+  {
+    "id": "3",
+    "name": "Sorbonne University",
+    "country": "France",
+    "shortDescription": "Embrace the Parisian lifestyle and historic academia.",
+    "description": "Located in Paris, Sorbonne University is renowned for its humanities and science programs. Immerse yourself in the intellectual heart of France, with endless cafes, museums, and cultural landmarks right outside your classroom.",
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=600&auto=format&fit=crop",
+    "duration": "Summer Program",
+    "language": "French"
+  },
+  {
+    "id": "4",
+    "name": "National University of Singapore",
+    "country": "Singapore",
+    "shortDescription": "A global hub for innovation in Southeast Asia.",
+    "description": "NUS offers a global approach to education and research, with a focus on Asian perspectives and expertise. Live in a diverse, green, and seamlessly connected city-state.",
+    "imageUrl": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=600&auto=format&fit=crop",
+    "duration": "1 Semester",
+    "language": "English"
+  },
+  {
+    "id": "5",
+    "name": "University of Melbourne",
+    "country": "Australia",
+    "shortDescription": "Top-tier education in Australia's cultural capital.",
+    "description": "Join a vibrant, multicultural campus in Melbourne. Known for its comprehensive curriculum and research output, you'll also enjoy the city's famous coffee culture, street art, and welcoming locals.",
+    "imageUrl": "https://images.unsplash.com/photo-1514395462725-fb4566210144?q=80&w=600&auto=format&fit=crop",
+    "duration": "1 Semester",
+    "language": "English"
+  }
+]
