@@ -20,7 +20,7 @@ Study Abroad Explorer allows users to:
 
 ## 🔗 Links
 
-* GitHub Repo: ()
+* GitHub Repo: (https://github.com/Medhanshug99/study-abroad-app)
 * Live Demo : (https://study-abroad-app-topaz.vercel.app/)
 
 ---
